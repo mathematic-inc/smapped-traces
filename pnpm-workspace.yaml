@@ -20,7 +20,7 @@ catalog:
   "@types/node": ^26.6.11
   better-sqlite3: ">=12.8.0 <14"
   esbuild: ^0.28.2
-  next: ^16.0.0
+  next: ^16.5.0
   source-map: ">=0.7.5 <0.9.0"
   stacktrace-parser: ^0.1.5
   tinyglobby: ^0.2.13
